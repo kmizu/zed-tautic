@@ -1,8 +1,8 @@
 id = "tautic"
 name = "Tautic"
-version = "0.1.2"
+version = "0.1.3"
 schema_version = 1
-description = "Tautic syntax, proof goals on hover, inlay hints and quick fixes for holes"
+description = "Run Tautic programs, inspect proof goals, and apply quick fixes"
 authors = ["kmizu"]
 repository = "https://github.com/kmizu/zed-tautic"
 languages = ["languages/tautic"]
@@ -10,7 +10,7 @@ languages = ["languages/tautic"]
 [grammars.tautic]
 path = "editors/tree-sitter-tautic"
 repository = "https://github.com/kmizu/tautic"
-rev = "ce25717b7039c0074a437a20967a555a4e6db692"
+rev = "10fc9feb78af71784fe51d29de49d814e9730b8a"
 
 [language_servers.tautic]
 name = "Tautic"
