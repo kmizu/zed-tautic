@@ -1,0 +1,17 @@
+id = "tautic"
+name = "Tautic"
+version = "0.1.2"
+schema_version = 1
+description = "Tautic syntax, proof goals on hover, inlay hints and quick fixes for holes"
+authors = ["kmizu"]
+repository = "https://github.com/kmizu/zed-tautic"
+languages = ["languages/tautic"]
+
+[grammars.tautic]
+path = "editors/tree-sitter-tautic"
+repository = "https://github.com/kmizu/tautic"
+rev = "ce25717b7039c0074a437a20967a555a4e6db692"
+
+[language_servers.tautic]
+name = "Tautic"
+languages = ["Tautic"]
