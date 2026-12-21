@@ -1,6 +1,6 @@
 id = "tautic"
 name = "Tautic"
-version = "0.1.7"
+version = "0.1.8"
 schema_version = 1
 description = "Run Tautic programs, inspect proof goals, and apply quick fixes"
 authors = ["kmizu"]
@@ -10,7 +10,7 @@ languages = ["languages/tautic"]
 [grammars.tautic]
 path = "editors/tree-sitter-tautic"
 repository = "https://github.com/kmizu/tautic"
-rev = "2b614f07e41d0429ddffda79e2e2d515c841dcfe"
+rev = "df8f02b4421d82b8d3dd3a85b2a3b37a49744409"
 
 [language_servers.tautic]
 name = "Tautic"
